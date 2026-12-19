@@ -1,0 +1,2 @@
+# ogrenme-gunlugu
+Öğrenme günlüğüm
